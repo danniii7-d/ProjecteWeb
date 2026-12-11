@@ -1,0 +1,454 @@
+:root {
+    --color-fons: #f8f3e9;
+    --color-secundari: #d6c1a5;
+    --color-principal: #a34d35;
+    --color-accent: #556342;
+    --color-text: #352c25;
+    --color-blanc: #ffffff;
+    --font-titols: Georgia, serif;
+    --font-text: Arial, sans-serif;
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--color-fons);
+    color: var(--color-text);
+    font-family: var(--font-text);
+    margin: 0;
+    line-height: 1.6;
+}
+h1,
+h2,
+h3 {
+    font-family: var(--font-titols);
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+.navegacio-principal ul,
+.navegacio-peu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.navegacio-principal a,
+.navegacio-peu a,
+.marca {
+    text-decoration: none;
+    color: var(--color-text);
+}
+.capcalera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 40px;
+    background-color: var(--color-fons);
+    border-bottom: 1px solid var(--color-secundari);
+}
+.marca {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+.nom-marca {
+    font-family: var(--font-titols);
+    font-size: 32px;
+    font-style: italic;
+}
+.subtitol-marca {
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.navegacio-principal ul {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+.navegacio-principal a {
+    font-size: 15px;
+}
+.navegacio-principal a[aria-current="page"] {
+    color: var(--color-principal);
+    border-bottom: 2px solid var(--color-principal);
+    padding-bottom: 5px;
+}
+.navegacio-principal a:hover {
+    color: var(--color-principal);
+}
+.peu-pagina {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    padding: 40px;
+    background-color: var(--color-text);
+    color: var(--color-fons);
+}
+.nom-restaurant-peu {
+    font-family: var(--font-titols);
+    font-size: 24px;
+    margin-top: 0;
+}
+.navegacio-peu ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.navegacio-peu a,
+.informacio-legal a {
+    color: var(--color-fons);
+}
+.informacio-legal {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--color-secundari);
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    font-size: 13px;
+}
+.presentacio-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 500px;
+    padding: 60px 24px;
+    text-align: center;
+    background-color: var(--color-text);
+    color: var(--color-blanc);
+}
+.presentacio-principal h1 {
+    font-size: 18px;
+    font-weight: normal;
+}
+.presentacio-principal p {
+    font-family: var(--font-titols);
+    font-size: 42px;
+    line-height: 1.2;
+    max-width: 700px;
+}
+.presentacio-principal {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("../img/foto-menjar.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.boto-principal {
+    display: inline-block;
+    background-color: var(--color-principal);
+    color: var(--color-blanc);
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.boto-principal:hover {
+    background-color: var(--color-accent);
+}
+.presentacio-restaurant {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 24px;
+}
+.presentacio-restaurant h2 {
+    font-size: 32px;
+}
+.presentacio-restaurant img {
+    border-radius: 8px;
+    justify-self: center;
+}
+.text-presentacio a {
+    color: var(--color-principal);
+    font-weight: bold;
+}
+.pagina-carta,
+.pagina-nosaltres,
+.pagina-contacte,
+.pagina-privadesa {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 60px;
+}
+.pagina-carta h1,
+.pagina-nosaltres h1,
+.pagina-contacte h1,
+.pagina-privadesa h1 {
+    font-size: 42px;
+    text-align: center;
+    margin-top: 0;
+}
+.menu-diari,
+.carta-restaurant {
+    background-color: var(--color-blanc);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--color-secundari);
+}
+.pagina-carta h2 {
+    color: var(--color-principal);
+    font-size: 30px;
+    border-bottom: 1px solid var(--color-secundari);
+    padding-bottom: 12px;
+}
+.pagina-carta li {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--color-fons);
+}
+.pagina-carta h3 {
+    color: var(--color-accent);
+    font-size: 22px;
+}
+.historia-restaurant,
+.cuina-restaurant,
+.espai-restaurant {
+    padding: 30px;
+    margin-bottom: 30px;
+    background-color: var(--color-blanc);
+    border-radius: 8px;
+}
+.pagina-nosaltres h2 {
+    font-size: 30px;
+    color: var(--color-principal);
+}
+.pagina-nosaltres img {
+    display: block;
+    margin: 24px auto 0;
+    border-radius: 8px;
+    max-height: 400px;
+    object-fit: contain;
+}
+.pagina-contacte {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 24px;
+}
+.pagina-contacte > h1,
+.pagina-contacte > p {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin: 0;
+}
+.dades-contacte,
+.horaris-restaurant,
+.contacte-formulari {
+    background-color: var(--color-blanc);
+    padding: 24px;
+    border-radius: 8px;
+    min-width: 0;
+}
+.dades-contacte,
+.horaris-restaurant {
+    grid-column: 1;
+}
+.contacte-formulari {
+    grid-column: 2;
+    grid-row: 3 / span 2;
+}
+.dades-contacte a {
+    display: block;
+    color: var(--color-principal);
+    overflow-wrap: anywhere;
+}
+.horaris-restaurant {
+    overflow-x: auto;
+}
+.contacte-formulari {
+    grid-column: 2;
+    grid-row: 3 / span 2;
+}
+
+.dades-contacte a {
+    display: block;
+    color: var(--color-principal);
+    overflow-wrap: anywhere;
+}
+.horaris-restaurant {
+    overflow-x: auto;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+caption {
+    font-weight: bold;
+    padding-bottom: 12px;
+}
+th,
+td {
+    padding: 10px;
+    border-bottom: 1px solid var(--color-secundari);
+    text-align: left;
+}
+thead {
+    background-color: var(--color-text);
+    color: var(--color-blanc);
+}
+tbody tr:nth-child(even) {
+    background-color: var(--color-fons);
+}
+.contacte-formulari form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+form label {
+    font-weight: bold;
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-accent);
+    border-radius: 6px;
+    font-family: var(--font-text);
+    font-size: 16px;
+}
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+input[type="checkbox"] {
+    accent-color: var(--color-principal);
+    width: 18px;
+    height: 18px;
+}
+button[type="submit"] {
+    background-color: var(--color-principal);
+    color: var(--color-blanc);
+    border: none;
+    padding: 14px 24px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button[type="submit"]:hover:not(:disabled) {
+    background-color: var(--color-accent);
+}
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+.pagina-privadesa {
+    max-width: 850px;
+}
+.pagina-privadesa section {
+    margin-bottom: 30px;
+}
+.pagina-privadesa h2 {
+    color: var(--color-principal);
+    font-size: 24px;
+}
+.pagina-privadesa a {
+    color: var(--color-principal);
+}
+:focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
+}
+.peu-pagina a:focus-visible,
+.presentacio-principal a:focus-visible {
+    outline-color: var(--color-blanc);
+}
+@media (max-width: 768px) {
+    .capcalera {
+        flex-direction: column;
+        padding: 16px;
+        gap: 16px;
+    }
+    .navegacio-principal ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+}
+@media (max-width: 768px) {
+    .peu-pagina {
+        grid-template-columns: 1fr;
+        padding: 24px;
+    }
+
+    .informacio-legal {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+@media (max-width: 768px) {
+    .presentacio-principal {
+        min-height: 400px;
+    }
+
+    .presentacio-principal p {
+        font-size: 30px;
+    }
+}
+@media (max-width: 768px) {
+    .presentacio-restaurant {
+        grid-template-columns: 1fr;
+        padding: 30px 20px;
+        gap: 24px;
+    }
+
+    .presentacio-restaurant h2 {
+        font-size: 28px;
+    }
+}
+@media (max-width: 768px) {
+    .pagina-carta,
+    .pagina-nosaltres,
+    .pagina-contacte,
+    .pagina-privadesa {
+        padding: 24px 16px;
+    }
+
+    .pagina-carta h1,
+    .pagina-nosaltres h1,
+    .pagina-contacte h1,
+    .pagina-privadesa h1 {
+        font-size: 32px;
+    }
+}
+@media (max-width: 768px) {
+    .pagina-contacte {
+        grid-template-columns: 1fr;
+    }
+
+    .dades-contacte,
+    .horaris-restaurant,
+    .contacte-formulari {
+        grid-column: auto;
+        grid-row: auto;
+        padding: 16px;
+    }
+}
+@media (max-width: 768px) {
+    .menu-diari,
+    .carta-restaurant,
+    .historia-restaurant,
+    .cuina-restaurant,
+    .espai-restaurant {
+        padding: 20px;
+    }
+}
+@media (max-width: 768px) {
+    th,
+    td {
+        padding: 6px;
+    }
+    table {
+        font-size: 12px;
+    }
+}
